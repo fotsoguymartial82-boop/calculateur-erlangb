@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculateur Erlang B - Réseau Mobile</title>
+    <style>
+        body { font-family: Arial, sans-serif; background:#1e3d59; color:white; text-align:center; padding:50px;}
+        input, select { font-size: 1rem; padding:8px; }
+        .container { background:#283d68; padding:20px; border-radius:10px; width:320px; margin:auto;}
+        button { padding:10px 15px; background:#ff6e40; border:none; color:white; font-weight:bold;}
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Calculateur Erlang B</h2>
+
+    <form method="post">
+        <select name="mode">
+            <option value="N">Calculer N</option>
+            <option value="A">Calculer A</option>
+        </select><br><br>
+
+        <input type="text" name="val1" placeholder="Entrer valeur"><br><br>
+        <input type="text" name="pr" placeholder="Probabilité de rejet (ex: 0.02)"><br><br>
+
+        <button type="submit">Calculer</button>
+    </form>
+
+    <h3>{{ result }}</h3>
+</div>
+
+</body>
+</html>
